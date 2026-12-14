@@ -1,0 +1,1 @@
+`sample_stockout.csv` is a **synthetic teaching sample**, not PND operational data. It illustrates candidate inventory features and a binary stockout-risk label. Public external datasets documented by the site: Iris, Wine Quality and Breast Cancer Wisconsin (Diagnostic) from the UCI Machine Learning Repository. Check current license and access terms before reuse.
